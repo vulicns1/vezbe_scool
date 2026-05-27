@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>parseInt i parseFloat</title>
+    <script>
+        function saberi() {
+            var prvi = parseFloat(document.forma.prvi.value);
+            var drugi = parseFloat(document.forma.drugi.value);
+            // console.log(typeof prvi);
+            console.log(prvi + drugi);
+
+        }
+
+    </script>
+</head>
+<body>
+    <h1>parseInt i parseFloat</h1>
+
+    <form name="forma">
+        <input type="number" name="prvi">
+        <input type="number" name="drugi">
+        <input type="button" value="Saberi" onclick="saberi();">
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,38 @@
+.navigation {
+    background-color: #f9ed69;
+    display: flex;
+    padding: 20px;
+    justify-content: space-between; 
+
+    ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 15px;
+
+        a {
+            color: #333;
+            font-size: 18px;
+            text-decoration: none;
+
+            &:hover {
+                color: #0081ff; 
+            }
+        }
+
+        &.right-section {
+            a {
+                color: #0081ff;
+            }
+        }
+    }
+}
+
+
+   
+
+
+
+
+

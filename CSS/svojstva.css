@@ -1,0 +1,91 @@
+ /* html, body {
+    margin: 0;
+    padding: 0;
+} */
+
+
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+   /* background-image: url("logo.avif");
+    background-repeat: no-repeat;
+    /* background-position: right top; */
+    /*background-position: center top;
+    background-attachment: fixed;
+    background-color: burlywood; */
+
+    background: url("logo.avif") no-repeat top fixed burlywood;
+    
+}
+
+p {
+    text-indent: 50px;
+    text-align: justify;
+    
+}
+span {
+    text-decoration: underline;
+}
+
+a {text-decoration: none;
+
+}
+
+h1 {
+    text-transform: uppercase;
+    font-family:"Rubik Moonrocks", sans-serif;
+    margin: 0; 
+    /* margin-left: 10px;
+       margin-right: 10px;
+       margin-top: 10px;
+       margin-bottom: 10px; */
+
+       background-color: bisque;
+
+       padding: 0; 
+
+
+}
+
+.treci-pasus {
+    text-indent: 0;
+    text-align: left;
+    letter-spacing: .9px; /* isto kao i 0.9px */
+    word-spacing: 5px;line-height: 1.5; /* 150% od velicine samih slova */
+    color: rgba(208, 0, 255, 0.5);
+}
+
+
+
+.link {
+    font-style: italic;
+    font-weight: 900;
+    font-size: 30px;
+}
+
+.roditelj-div {
+     background-color: powderblue;
+     width: 50%;
+     height: 300px;
+     margin: auto;
+}
+
+.dete-div {
+     background-color: brown;
+     width: 50%;
+     height: 150px;
+     
+}
+
+.border-primer {
+    /*border-style: solid;
+    border-color: black;
+    border-width: 5px; */
+
+    border: 3px solid black;
+    height: 200px;
+    width:200px; 
+    border-radius: 15px 30px;
+}

@@ -1,0 +1,26 @@
+.alert p {
+  font-size: 20px;
+  border-radius: 4px;
+  margin: 15px;
+  padding: 15px;
+  border-width: 1px 1px 1px 5px;
+  border-style: solid;
+}
+.alert .suc {
+  background-color: #dff0d8;
+  border-color: #d6e9c6;
+}
+.alert .dan {
+  background-color: #f2dede;
+  border-color: #ebccd1;
+}
+.alert .war {
+  background-color: #fcf8e3;
+  border-color: #faebcc;
+}
+.alert .inf {
+  background-color: #d9edf7;
+  border-color: #bce8f1;
+}
+
+/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,25 @@
+a {
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+
+a:link {
+    text-decoration: none;
+}
+
+a:visited {
+    background-color: blue;
+}
+
+.top-div {
+    width: 100%;
+    text-align: right;
+}
+
+.cenar-div {
+    text-align: center;
+    
+}

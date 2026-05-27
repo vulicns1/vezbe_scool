@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nizovi</title>
+</head>
+<body>
+    <h1>Nizovi</h1>
+
+    <p id="auto"></p>
+
+    <script>
+        var automobili = ["Toyota", "Subaru", "Fiat", "Daihatsu", "Isuzu"];
+        // console.log("Originalni niz", automobili);
+
+        // dodavanje elemennata na kraj niza
+        automobili.push("Honda");
+        // console.log("Push metoda", automobili);
+
+        // dodavanje na pocetak niza
+        automobili.unshift("Nissan");
+        // console.log("Unshift metoda", automobili);
+
+        // brisanje poslednjeg elementa
+        automobili.pop();
+        // console.log("Pop metoda", automobili);
+
+        // brisanje prvog elementa niza
+        automobili.shift();
+        // console.log("Shift metoda", automobili);
+
+        // promena nekog elementa niza
+        automobili[3] = "Honda";
+        // console.log("Promena elementa", automobili);
+
+        // dodavanje jednog ili vise elemenata u niz
+        automobili.splice(1, 0, "Lexus", "Ford");
+        // console.log("Splice dodavanje", automobili);
+
+        // brisanje pomocu splice metode
+        automobili.splice(2, 1);
+        // console.log("Splice brisanje", automobili);
+
+        //  Konkatenacija nizova - spajanje nizova
+        var niz1 = [1, 2, 3];
+        var niz2 = [4, 5, 6];
+        var spojeniNizovi = niz1.concat(niz2);
+        // console.log("Spojeni nizovi", spojeniNizovi);
+
+        // pretvaranje niza u string
+        document.getElementById("auto").innerHTML = automobili.join(" <hr> ");
+                                                              // (""); (" "); (","); (" <br> ")
+        
+        // filter metoda
+        // vraca rezultate koje pronadje kao novi niz
+        var niz = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+        var parniBrojevi = niz.filter(function(broj) {
+            return broj % 2 == 0;
+        });
+        console.log("Parni brojevi", parniBrojevi);
+        
+        var pojmovi = ["lopta", "kosarka", "rezultat", "bonus", "kos", "trener", "kosarkas"];
+
+        var pretraga = pojmovi.filter(function(rec) {
+            // return rec.length > 6;
+            return rec.includes("kos");
+        })
+
+        console.log("Pretraga", pretraga);
+
+        // find metoda
+        // vraca prvi rezultat na koji naidje
+        // var rezultat = pojmovi.find(function(rec) {
+        //    return rec.includes("kos");
+        // });
+
+        // ES6 sintaksa za funkcije - arrow funkcije
+        var rezultat = pojmovi.find(rec => rec.includes("kos"));
+
+        console.log(rezultat);
+
+        // findIndex - vraca index elementa iz niza
+
+        var index = pojmovi.findIndex(rec => rec == "kos");
+        console.log(index);
+    </script>
+    
+</body>
+</html>

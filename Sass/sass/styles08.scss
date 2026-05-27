@@ -1,0 +1,28 @@
+$baseColor: purple;
+
+.wrapper {
+    p {
+        padding: 20px;
+        margin-bottom: 20px;
+        &.basic {
+            background-color: $baseColor;
+            color: #fff;
+        }
+
+        &.lighter {
+            background-color: lighten($baseColor, 30);
+        }
+
+        &.darker {
+            background-color: darken($baseColor, 10);
+            color: #fff;
+        }
+    }
+}
+
+   
+
+
+
+
+

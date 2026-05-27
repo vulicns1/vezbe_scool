@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niz Objekata</title>
+</head>
+<body>
+    <h1>Niz Objekata</h1>
+
+    <div id="hoteli"></div>
+
+    <script>
+        var hoteli = [
+            {
+                naziv: "Hotel Centar",
+                adresa: "Uspenska 1",
+                brojSoba: 100,
+                rezervisano: 50,
+                bazen: false,
+                brojSlobodnihSoba: function () {
+                    return this.brojSoba - this.rezervisano;
+                }
+            },
+            {
+                naziv: "Hotel Seraton",
+                adresa: "Polgar Andrasa 1",
+                brojSoba: 150,
+                rezervisano: 30,
+                bazen: true,
+                brojSlobodnihSoba: function () {
+                    return this.brojSoba - this.rezervisano;
+                }
+            }
+        ];
+
+        console.log(hoteli);
+
+        var res = "";
+
+        for (i = 0; i < hoteli.length; i++) {
+            var hotel = hoteli[i];
+            res += `<h2>Podaci o hotelu:</h2>`;
+            res += `<p>Naziv: ${hotel.naziv}</p>`;
+            res += `<p>Adresa: ${hotel.adresa}</p>`;
+            res += `<p>Kapacitet: ${hotel.brojSoba}</p>`;
+            res += `<p>Rezervisano: ${hotel.rezervisano}</p>`;
+            res += `<p>Broj slobodnih soba: ${hotel.brojSlobodnihSoba()}</p>`;
+            res += `<p>Bazen: ${hotel.bazen ? "IMA" : "NEMA"}</p>`; 
+            res += `<hr>`;      
+         }
+
+         document.getElementById("hoteli").innerHTML = res;
+
+         // ugnjezdeni objekti
+         var kompanija = {
+            naziv: "Smart School",
+            delatnost: "Edukacija",
+            lokacija: {
+                adresa: "Bulevar Oslobodjenja 78",
+                sprat: "V",
+                lat: 45.249209,
+                lng: 19.838300
+            }
+         }
+
+         console.log(kompanija);
+         console.log("Adresa kompanije je: " + kompanija.lokacija.adresa);
+
+         function glavnaFunkcija(callback, fallback) {
+            try {
+                alert("Hello");
+                // allert("Hello"); => doslo je do greske i prikazuje se fallback funkcija
+                callback();
+            } catch (err) {
+                fallback();
+            }
+         }
+         function callback() {
+            console.log("Callback funkcija");
+         }
+         function fallback() {
+            console.log("Fallback funkcija, desila se greska");
+         }
+
+         glavnaFunkcija(callback, fallback);
+
+
+
+    </script>
+    
+</body>
+</html>

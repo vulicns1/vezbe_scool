@@ -1,0 +1,15 @@
+.container {
+    background-color: $bgColor;
+    padding: 30px;
+
+    h1 {
+        font-size: 22px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+
+    li {
+        color: $listColor;
+        margin: 15px;
+    }
+}

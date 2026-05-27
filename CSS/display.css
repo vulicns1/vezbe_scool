@@ -1,0 +1,30 @@
+.primer-1 {
+    display: none; 
+
+    /*visibility: hidden; */
+    /* Iako je sakriven, cuva svoje mesto*/
+}
+
+.primer-2 {
+    background-color: yellow;
+    display: inline;
+/* Inline elementi ne mogu menjati sirinu i visinu i ne dodaje se padding*/
+    width: 300px;
+    height: 150px;
+
+}
+
+.primer-3 {
+    background-color: yellow;
+    width: 300px;
+    height: 150px;
+    line-height: 150px;
+}
+
+.primer-4 {
+    background-color: yellow;
+    display: inline-block;
+    width: 300px;
+    height: 150px;
+    padding: 30px;
+}

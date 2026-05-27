@@ -1,0 +1,35 @@
+.container {
+    .alert {
+        background-color: #fdd;
+        border: 1px solid red;
+        padding: 15px;
+        font-size: 20px;
+    }
+
+    .warning {
+        @extend .alert;
+        width: 600px;
+        margin: auto;
+        color: blue;
+        background-color: yellow;
+    }
+
+    .button {
+        background-color: red;
+        color: white;
+        padding: 20px;
+        margin: 20px;
+    }
+
+    .border-style {
+        border: 3px solid blue;
+    }
+
+    .custom-border {
+        @extend .button; 
+        @extend .border-style;
+        width: 500px;
+        margin: auto;
+        border: 5px solid yellow;
+    }
+}

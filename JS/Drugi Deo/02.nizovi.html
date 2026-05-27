@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nizovi</title>
+</head>
+<body>
+    <h1>Nizovi</h1>
+
+    <p id="auto"></p>
+
+    <script>
+
+        var automobili = ["Toyota", "Subaru", "Fiat", "Daihatsu", "Isuzu", "Audi", "Ferari"];
+
+        // pristupanje elementu niza
+        document.getElementById("auto").innerHTML = automobili[2];
+
+        // duzina niza
+
+        var duzinaNiza = automobili.length;
+        console.log("Duzina niza je: " + duzinaNiza);
+
+        // pristupanje poslednjem elementu niza
+        document.getElementById("auto").innerHTML = automobili[automobili.length - 1];
+
+        // prolazak kroz niz
+        // for (i = 0; i < automobili.length; i++) {
+        //    console.log(automobili[i]);
+        // }
+
+        var rez = "<ol>";
+        for (i = 0; i < automobili.length; i++) {
+            rez += "<li>" + automobili[i] + "</li>";
+        }
+        rez += "</ol>";
+
+        document.getElementById("auto").innerHTML = rez;
+
+    </script>
+    
+</body>
+</html>

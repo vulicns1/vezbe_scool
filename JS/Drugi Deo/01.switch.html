@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch</title>
+</head>
+<body>
+    <h1>Switch</h1>
+
+    <p id="dan"></p>
+
+    <script>
+        var danas = new Date;
+        var danUNedelji = danas.getDay();
+        var rezultat = "";
+
+        switch (danUNedelji) {
+            case  0:
+                rezultat = "Nedelja";
+                break;
+            case 1: 
+                rezultat = "Ponedeljak";
+                break;
+            case 2: 
+                rezultat = "Utorak";
+                break;
+            case 3: 
+                rezultat = "Sreda";
+                break;
+            case 4: 
+                rezultat = "Cetrvtak";
+                break;
+            case 5: 
+                rezultat = "Petak";
+                break;
+            case 6: 
+                rezultat = "Subota";
+                break; // ovde ne mora break
+             
+        }
+
+        document.getElementById("dan").innerHTML = rezultat;
+
+        function vrednost () {
+            var vrednost = prompt("Unesi vrednost");
+
+            switch (vrednost) {
+                case "0":
+                case "1": 
+                    alert("Nula ili jedan");
+                    break;
+                case "2": 
+                    alert("Dva");
+                    break;
+                default: 
+                     alert("Nepoznata vrednost");    
+            
+                }
+            
+        }
+
+        vrednost();  
+    </script>
+
+    
+</body>
+</html>

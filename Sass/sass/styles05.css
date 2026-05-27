@@ -1,0 +1,29 @@
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.links .btn {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #fff;
+  display: inline-block;
+  padding: 12px 24px;
+}
+.links .btn.btn-primary {
+  background-color: #ff7900;
+}
+.links .btn.btn-primary:hover {
+  background-color: #cd772a;
+}
+.links .btn.btn-secondary {
+  background-color: #4285f4;
+}
+.links .btn.btn-secondary:hover {
+  background-color: #1458c9;
+}
+
+/* Ovaj komentar ce se videti u css fajlu *//*# sourceMappingURL=styles05.css.map */

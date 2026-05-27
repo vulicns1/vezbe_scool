@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vezba 10 - inventors</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>Vezba 10 - Inventors</h1>
+
+    <ol>
+        <li>Prikazati sve podatke svih osoba na stranici.</li>
+        <li>Prikazati podatak samo od osobe 'Galileo Galilei'.</li>
+        <li>Napraviti pretragu po godini rodjenja (od - do).</li>
+        <li>Napraviti pretragu osoba po imenu ili prezimenu.</li>
+    </ol>
+
+    <input type="button" value="Show all inventors" onclick="showAll();">
+    <input type="button" value="Galileo Galilei" onclick="showGalileoInfo();">
+
+    <br><br>
+
+    <span>Born between:</span>
+    <input type="number" id="fromYear" placeholder="From Year"> 
+    <input type="number" id="toYear" placeholder="To Year">
+    <input type="button" value="Search by year" onclick="searchByYear();">
+
+    <br><br>
+
+    <span>search by:</span>
+    <select id="searchType">
+        <option value="first">First Name</option>
+        <option value="last">Last Name</option>
+    </select>
+    <input type="text" id="search" onkeydown="searchByName();">
+    <input type="button" value="Search" onclick="searchByName();">
+
+    <br><br><hr>
+
+    <table id="inventors"></table>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forme</title>
+</head>
+<body>
+    <h1>Forme</h1>
+    <form method="post">
+        <fieldset>
+            <legend>Podaci o korisniku</legend>
+            <input type="text" name="imeKorisnika" id="name" placeholder="Ime">
+
+            <br><br>
+            
+            <input type="text" name="prezimeKorisnika" id="lastname" placeholder="Prezime">
+        </fieldset>
+        
+
+        <br><br>
+        <label for="city">Unesite grad (skraceni naziv): </label>
+        <input type="text" name="grad" id="city" size="10" maxlength="2">
+
+        <br><br>
+        <label for="password">Lozinka: </label>
+        <input type="password" name="lozinka" id="password">
+
+        <br><br>
+        <label for="eml">Email: </label>
+        <input type="email" name="email" id="eml">
+
+        <br><br>
+        <label for="quantity">Unesite kolicinu: </label>
+        <input type="number" name="kolicina" id="quantity" min="1" max="5">
+
+        <br><br>
+        <label for="dob">Unesite datum rodjenja: </label>
+        <input type="date" name="datumRodjenja" id="dob">
+        <input type="time" name="vreme">
+        <input type="datetime-local" name="dateTime">
+
+        <br><br>
+        <fieldset>
+            <legend>Izaberite nacin placanja</legend>
+            <input type="radio" name="nacin placanja" id="visa" value="visa" checked><label for="visa">Visa</label>
+            <br>
+            <input type="radio" name="nacin placanja" id="masterCard" value="masterCard"><label for="masterCard">MasterCard</label>
+            <br>
+            <input type="radio" name="nacin placanja" id="payPal" value="payPal"><label for="payPal">PayPal</label>
+        </fieldset>
+        
+
+        <br><br>
+        <p>Ja vozim:</p>
+        <input type="checkbox" name="vozilo1" value="bicikl" id="bike"><label for="bike">Bicikl</label>
+        <br><br>
+        <input type="checkbox" name="vozilo2" value="automobil" id="car"><label for="car">Automobil</label>
+        <br><br>
+
+        <label for="cars">Izaberite automobil:</label>     
+        <select name="automobil" id="cars">
+            <option selected disabled>Molimo Vas da izaberete automobil...</option>
+            <option>Zastava</option>
+            <option>Toyota</option>
+            <option>Subaru</option>
+            <option>Audi</option>
+            <option>BMW</option>
+        </select>
+
+        <br><br>
+
+        <textarea name="komentar" placeholder="Unesite komentar..." cols="30" rows="10"></textarea>
+        <br><br>
+
+        <input type="reset" value="Ponisti sva polja">
+        <input type="submit" value="Posalji podatke forme">
+
+        <br><br>
+
+        <input type="file" name="fajl" multiple>
+        <input type="range" name="range">
+
+        <br><br><br><br><br>
+
+
+
+
+
+
+    </form>
+    
+</body>
+</html>

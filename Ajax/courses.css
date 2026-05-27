@@ -1,0 +1,9 @@
+th, td {
+    text-align: left;
+    padding: 2px, 5px;
+}
+
+.course-img {
+    width: 30px;
+    height: 30px;
+}

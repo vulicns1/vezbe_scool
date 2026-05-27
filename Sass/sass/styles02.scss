@@ -1,0 +1,17 @@
+$baseColor: red;
+
+h1 {
+    color: $baseColor;
+}
+
+$color-primary: dodgerblue;
+$color-text: #fff;
+$font-size: 20px;
+
+p {
+    background-color: $color-primary;
+    color: $color-text;
+    font-size: $font-size;
+    padding: 20px;
+    border: 2px solid green;
+}

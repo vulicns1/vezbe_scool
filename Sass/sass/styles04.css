@@ -1,0 +1,19 @@
+.wrapper h1 {
+  color: green;
+}
+.wrapper a {
+  background-color: red;
+  color: #fff;
+  font-size: 20px;
+  display: block;
+  padding: 15px;
+}
+.wrapper a:hover {
+  background-color: blue;
+}
+.wrapper .main-heading.blue {
+  background-color: gray;
+  color: blue;
+  text-align: center;
+  font-size: 25px;
+}/*# sourceMappingURL=styles04.css.map */

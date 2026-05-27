@@ -1,0 +1,43 @@
+$primary-color: #ff7900;
+$primary-hover-color: #cd772a;
+$secondary-color: #4285f4;
+$secondary-hover-color: #1458c9;
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+
+.btn {
+    
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    border-radius: 4px;
+    text-decoration: none;
+    // background-color: red;
+    color: #fff;
+    display: inline-block;
+    padding: 12px 24px;
+
+    &.btn-primary {
+        background-color: $primary-color;
+        &:hover {
+            background-color: $primary-hover-color;
+        }
+    }
+
+    &.btn-secondary {
+        background-color: $secondary-color;
+        &:hover {
+            background-color: $secondary-hover-color;
+        }
+
+    }
+}
+
+}
+
+//Jednolinijski komentar- samo za sass fajl, nece se videti u css fajlu
+/* Ovaj komentar ce se videti u css fajlu */

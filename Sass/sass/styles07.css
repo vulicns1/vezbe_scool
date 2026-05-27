@@ -1,0 +1,24 @@
+.navigation {
+  background-color: #f9ed69;
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+}
+.navigation ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+.navigation ul a {
+  color: #333;
+  font-size: 18px;
+  text-decoration: none;
+}
+.navigation ul a:hover {
+  color: #0081ff;
+}
+.navigation ul.right-section a {
+  color: #0081ff;
+}/*# sourceMappingURL=styles07.css.map */

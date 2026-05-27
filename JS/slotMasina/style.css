@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper {
+    width: 600px;
+    padding: 20px;
+    margin: 0 auto;
+    background-color: burlywood;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 8px 10px 8px rgba(0,0,0,0.79);
+}
+
+span {
+    font-size: 70px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace
+}
+
+input {
+    font-size: 30px;
+    border-radius: 5px;
+    background-color: darkturquoise;
+    width: 180px;
+    height: 60px;
+    text-transform: uppercase; 
+    box-shadow: inset 0px 0px 50px -4px rgba(0,0,0,0.79);
+}
+
+input:hover {
+    background-color: aqua;
+    cursor: pointer;
+}
+
+h1 {
+    text-transform: uppercase;
+    font-size: 2.5rem;
+}
+
+#prvi, #drugi, #treci {
+    display: inline-block;
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    padding: 10px;
+    background-color: lightskyblue; 
+    box-shadow: inset 0px 0px 50px -4px rgba(0,0,0,0.79);
+}
+
+#poruka, #kredit {
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+#kredit {
+    color: darkblue;
+}
+
+img {
+    width: 80px;
+    height: 100px;
+}
+

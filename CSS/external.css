@@ -1,0 +1,51 @@
+p {
+    color: red;
+}
+
+h1, h2 {
+    color: green;
+}
+.bordo {
+    color: brown !important;
+}
+
+
+.centar {
+    text-align: center;
+}
+/* Komentar*/
+
+/* 
+Viselinijski komentar
+*/
+
+#opis {
+    color: blue;
+}
+
+#opis2 {
+    color: green;
+}
+
+h2.centar {
+    color: aqua;
+}
+
+div p {
+    /* Selektuje sve p tagove unutar div tagova */
+}
+
+div>p {
+    /* Selektuje samo direktnu decu div elementa */
+    color: chartreuse;
+}
+
+div+p {
+    /* Selektuje samo prvi p element nakon div elementa */
+    background-color: yellow;
+}
+
+span {
+    color: deeppink;
+}
+

@@ -1,0 +1,18 @@
+.color-green {
+    color: green;
+}
+
+.template-header a {
+    border-bottom: 4px solid transparent;
+}
+
+.template-header a :hover {
+    border-bottom: 4px solid white;
+}
+
+.template-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

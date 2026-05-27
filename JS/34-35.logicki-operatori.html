@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logicki operatori</title>
+    <script>
+        function uporedi() {
+            var danas = new Date;
+            var danUNedelji = danas.getDay();
+            var mesec = danas.getMonth();
+            var godina = danas.getFullYear();
+
+            // primer za &&(i) logicki operator
+            if (danUNedelji == 2 && mesec == 3 && godina == 2026) {
+                console.log("Danas je utorak u martu i godina je 2026.");
+            } else {
+                console.log("Danas je neki drugi dan ili neki drugi mesec ili je neka druga godina");
+            }
+
+            // primer za ||(ili) logicki operator
+            // if (danUNedelji == 2 || mesec == 3) {
+            //    console.log("Danas je ili utorak, ili je mart mesec, ili je utorak u martu");         
+            // }
+        }
+    </script>
+</head>
+<body>
+    <h1>Logicki operatori</h1>
+
+    <input type="button" value="Poredjenje" onclick="uporedi();">
+</body>
+</html>

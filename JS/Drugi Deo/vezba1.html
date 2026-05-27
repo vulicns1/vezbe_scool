@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vezba 1</title>
+</head>
+<body>
+    <h1>Vezba 1</h1>
+
+    <script>
+        // 1 - iz niza procitati nasumicno jedan naslov serije
+        var serije = ["Bolji zivot", "The Sopranos", "The Wire", "Game of Thrones", "Breaking Bad", "Friends"]
+        var omiljenaSerija = serije[Math.floor(Math.random() * serije.length)];
+        console.log("Omiljena serija: ", omiljenaSerija);
+
+        // 2 - sabrati sve elemente iy niza 'brojevi' i logovati u konzolu
+        var brojevi = [10, 24, 63, 32, 53, 86];
+        var zbir = 0;
+        for (i = 0; i < brojevi.length; i++) {
+            zbir += brojevi[i];
+        }
+        console.log("Zbir brojeva je: " + zbir);
+
+        // 3 - generisati naslove od <h1> do <h6> tako sto cemo funkciji proslediti dva parametra
+        // 1,3 => <h1>, <h2>, <h3>
+        // 3,6 => <h3>, <h4>, <h5>, <h6>    
+        function generisiNaslove(pocetak, kraj) {
+            for (i = pocetak; i <= kraj; i++) {
+                document.write(`<h${i}>Ovo je generisani naslov</h${i}>`);
+            }
+        } 
+        
+        generisiNaslove(1,4);
+
+        // 4 - Napraviti funkciju koja pravi akronim za zadatu frazu
+        // random access memory => RAM
+        function generisiAkronim(tekst) {
+            var akronim = "";
+
+            var splitted = tekst.split(" ");
+
+            for (i = 0; i < splitted.length; i++) {
+                // 1. nacin:
+                // akronim += splitted[i].substring(0, 1);
+
+                // 2. nacin
+                var element = splitted[i];
+                akronim += element[0];
+
+                // 3. nacin
+                // akronim += splitted[i][0]; -> ne koristiti
+            }
+            return akronim.toUpperCase();
+        }
+        
+        console.log(generisiAkronim("random access memory"));
+        console.log(generisiAkronim("power transfer unit"));
+        console.log(generisiAkronim("document object model"));
+
+
+
+    </script>
+
+
+    
+</body>
+</html>

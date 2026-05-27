@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VezbaForme</title>
+</head>
+<body>
+    <h1>VezbaForme</h1>
+    <form action="https://formspree.io/f/xrepbebq" method="post">
+        <label for="ime">Ime:</label>
+        <input type="text" name="ime" id="name">
+        <br><br>
+        <label for="prezime">Prezime:</label>
+        <input type="text" name="prezimeKorisnika" id="lastname">
+        <br><br>
+        <label for="adresa">Adresa:</label>
+        <textarea name="Adresa" id="adresa"  cols="35" rows="3">
+        </textarea>
+    
+        <label for="grad">Grad:</label>
+        <select name="grad" id="grad" size="3">
+            <option>Cacak</option>
+            <option>Beograd</option>
+            <option selected>Nis</option>
+            <option>Novi Sad</option>
+        </select>
+
+        <br><br>
+        Pol:
+        <input type="radio" name="pol" id="muski" checked><label for="muski">Muski</label>
+        <input type="radio" name="pol" id="zenski" checked><label for="zenski">Zenski</label>
+
+        <br><br>
+
+        <label for="godine">Godine</label>
+        <select name="godine" id="godine">
+            <option>0-15</option>
+            <option>16-30</option>
+            <option>31-45</option>
+            <option>preko 45</option>
+        </select>
+
+        <br><br>
+
+        <input type="checkbox" name="newsletters" value="YES" id="newsletters"><label for="newsletters">Da, zelim da mi posaljete informacije</label>
+        <br><br>
+
+        <input type="submit" value="Potvrdi">
+        <input type="reset" value="Obrisi">
+
+
+
+
+
+
+
+ 
+
+
+    </form>
+
+</body>
+</html>

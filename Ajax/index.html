@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajax</title>
+</head>
+<body>
+    <h1>Promise i Async/Await</h1>
+
+    <p id="content">Kliknite na dugme</p>
+    <input type="button" value="Promeni sadrzaj" id="btn" />
+
+    <script>
+
+     var contentEl = document.getElementById("content");
+     var btnEl = document.getElementById("btn");
+
+     btnEl.onclick = function () {
+        // console.log("btn clicked...");
+
+        // promise se zavrsava na dva nacina
+        // 1. resolved (uspesno je zavrsen)
+        // 2. rejected (neuspesno, desila se greska)
+
+        var p = new Promise(function (resolve, rejecte) {
+            setTimeout(function () {
+                var zbir = 1 + 1;
+                if (zbir === 2) {
+                    resolve("Operacija je uspesno zavrsena");
+                } else {
+                    reject("Doslo je do greske");
+                }
+
+            }, 2000); // 2 sekunde su simulacija odgovora servera
+        });
+
+        console.log(p);
+
+        // Promise ima 3 stanja
+        // 1. pending => inicijalno stanje, radnja jos uvek traje
+        // 2. fullfiled => asinhrona radnja je uspesno zavrsena => resolved
+        // 3. rejected => asinhrona radnja je zavrsena sa greskom
+
+        // Razresenje promise-a
+        // 1. nacin:
+        p.then(function (value) {
+            contentEl.innerHTML = value;
+        }).catch(function (err) {
+            console.log(err);
+        });
+     }
+    </script> 
+    
+</body>
+</html>

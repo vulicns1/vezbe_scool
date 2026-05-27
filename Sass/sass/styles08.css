@@ -1,0 +1,15 @@
+.wrapper p {
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.wrapper p.basic {
+  background-color: purple;
+  color: #fff;
+}
+.wrapper p.lighter {
+  background-color: #ff1aff;
+}
+.wrapper p.darker {
+  background-color: #4d004d;
+  color: #fff;
+}/*# sourceMappingURL=styles08.css.map */
